@@ -122,6 +122,9 @@
     "cross-spawn": "^7.1.2",
     "tar": "^8.1.0",
     "terser": "^5.51.4",
+    "css-what": "^8.1.0",
+    "minimatch": "^11.0.13",
+    "serialize-javascript": "^7.1.5",
     "webpack-bundle-analyzer": {
       "ws": "^7.5.14"
     }
